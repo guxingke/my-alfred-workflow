@@ -151,6 +151,58 @@
 				<string>{query}</string>
 			</dict>
 		</dict>
+		<!-- Script Filter: oj -->
+		<dict>
+			<key>type</key>
+			<string>alfred.workflow.input.scriptfilter</string>
+			<key>uid</key>
+			<string>oj-filter</string>
+			<key>version</key>
+			<integer>3</integer>
+			<key>config</key>
+			<dict>
+				<key>keyword</key>
+				<string>oj</string>
+				<key>title</key>
+				<string>URL Jump</string>
+				<key>script</key>
+				<string>./urljump "{query}"</string>
+				<key>scriptargtype</key>
+				<integer>0</integer>
+				<key>runningsubtext</key>
+				<string>Searching...</string>
+				<key>withspace</key>
+				<true/>
+				<key>argumenttype</key>
+				<integer>1</integer>
+				<key>type</key>
+				<integer>0</integer>
+				<key>escaping</key>
+				<integer>0</integer>
+				<key>queuemode</key>
+				<integer>1</integer>
+				<key>queuedelaycustom</key>
+				<integer>3</integer>
+				<key>queuedelayimmediatelyalinitially</key>
+				<true/>
+				<key>alfredfiltersresults</key>
+				<false/>
+			</dict>
+		</dict>
+		<!-- Open URL: oj -->
+		<dict>
+			<key>type</key>
+			<string>alfred.workflow.action.openurl</string>
+			<key>uid</key>
+			<string>oj-open</string>
+			<key>version</key>
+			<integer>1</integer>
+			<key>config</key>
+			<dict>
+				<key>url</key>
+				<string>{query}</string>
+			</dict>
+		</dict>
 		<!-- Keyword: vv -->
 		<dict>
 			<key>type</key>
@@ -314,6 +366,19 @@
 				<string></string>
 			</dict>
 		</array>
+		<key>oj-filter</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>oj-open</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitowards</key>
+				<string></string>
+			</dict>
+		</array>
 		<key>vv-trigger</key>
 		<array>
 			<dict>
@@ -417,6 +482,20 @@
 			<integer>600</integer>
 			<key>ypos</key>
 			<integer>350</integer>
+		</dict>
+		<key>oj-filter</key>
+		<dict>
+			<key>xpos</key>
+			<integer>100</integer>
+			<key>ypos</key>
+			<integer>650</integer>
+		</dict>
+		<key>oj-open</key>
+		<dict>
+			<key>xpos</key>
+			<integer>350</integer>
+			<key>ypos</key>
+			<integer>650</integer>
 		</dict>
 		<key>dd-trigger</key>
 		<dict>
