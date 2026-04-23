@@ -203,6 +203,58 @@
 				<string>{query}</string>
 			</dict>
 		</dict>
+		<!-- Script Filter: cj -->
+		<dict>
+			<key>type</key>
+			<string>alfred.workflow.input.scriptfilter</string>
+			<key>uid</key>
+			<string>cj-filter</string>
+			<key>version</key>
+			<integer>3</integer>
+			<key>config</key>
+			<dict>
+				<key>keyword</key>
+				<string>cj</string>
+				<key>title</key>
+				<string>Codeup Jump</string>
+				<key>script</key>
+				<string>URLJUMP_SECTION=codeup ./urljump "{query}"</string>
+				<key>scriptargtype</key>
+				<integer>0</integer>
+				<key>runningsubtext</key>
+				<string>Searching...</string>
+				<key>withspace</key>
+				<true/>
+				<key>argumenttype</key>
+				<integer>1</integer>
+				<key>type</key>
+				<integer>0</integer>
+				<key>escaping</key>
+				<integer>0</integer>
+				<key>queuemode</key>
+				<integer>1</integer>
+				<key>queuedelaycustom</key>
+				<integer>3</integer>
+				<key>queuedelayimmediatelyalinitially</key>
+				<true/>
+				<key>alfredfiltersresults</key>
+				<false/>
+			</dict>
+		</dict>
+		<!-- Open URL: cj -->
+		<dict>
+			<key>type</key>
+			<string>alfred.workflow.action.openurl</string>
+			<key>uid</key>
+			<string>cj-open</string>
+			<key>version</key>
+			<integer>1</integer>
+			<key>config</key>
+			<dict>
+				<key>url</key>
+				<string>{query}</string>
+			</dict>
+		</dict>
 		<!-- Keyword: vv -->
 		<dict>
 			<key>type</key>
@@ -405,6 +457,19 @@
 				<string></string>
 			</dict>
 		</array>
+		<key>cj-filter</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>cj-open</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitowards</key>
+				<string></string>
+			</dict>
+		</array>
 		<key>dd-trigger</key>
 		<array>
 			<dict>
@@ -496,6 +561,20 @@
 			<integer>350</integer>
 			<key>ypos</key>
 			<integer>650</integer>
+		</dict>
+		<key>cj-filter</key>
+		<dict>
+			<key>xpos</key>
+			<integer>100</integer>
+			<key>ypos</key>
+			<integer>800</integer>
+		</dict>
+		<key>cj-open</key>
+		<dict>
+			<key>xpos</key>
+			<integer>350</integer>
+			<key>ypos</key>
+			<integer>800</integer>
 		</dict>
 		<key>dd-trigger</key>
 		<dict>
