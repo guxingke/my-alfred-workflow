@@ -24,6 +24,8 @@
 		<string></string>
 		<key>JENKINS_TOKEN</key>
 		<string></string>
+		<key>JENKINS_SHOW_PARAMS</key>
+		<string>GIT_BRANCH,BUILD_NO</string>
 	</dict>
 	<key>variablesdontexport</key>
 	<array>
